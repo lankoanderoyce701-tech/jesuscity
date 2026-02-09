@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accueil -  Bibliothèque </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Poppins;}
+
+nav{
+background:white;
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.logo{color:#c62828;font-weight:bold;}
+
+.hero{
+height:100vh;
+background:url("pageaccueil.jpg")  no-repeat;
+background-size: cover;
+background-position: top center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+}
+
+.hero-content{position:relative;z-index:1;}
+
+.hero h1{
+font-family:"Playfair Display";
+font-size:55px;
+}
+
+.btn{
+background:#c62828;
+color:white;
+padding:12px 20px;
+border-radius:25px;
+text-decoration:none;
+display:inline-block;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">📚 BIBLIOTHEQUE JESUSCITY</div>
+<div>
+<a href="index.html">Accueil</a>
+<a href="livres.html">Livres</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Bienvenue à vous sur le site Jesuscity</h1>
+<p>Lieu où la connaissance véritable libère la conscience restaure l'âme et vivifie l'esprit.</p>
+<a href="livres.html" class="btn">Explorer les livres</a>
+</div>
+</section>
+
+</body>
+</html>

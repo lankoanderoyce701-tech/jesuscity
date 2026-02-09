@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livres - Ma Bibliothèque</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Poppins;}
+
+nav{
+background:white;
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.logo{color:#c62828;font-weight:bold;}
+
+.section{padding:60px;text-align:center;}
+
+.search{
+padding:12px;
+width:300px;
+border-radius:20px;
+border:1px solid #ccc;
+margin-bottom:20px;
+}
+
+.livres{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.livre{
+width:250px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.livre img{width:100%;border-radius:10px;}
+
+.livre a{
+display:block;
+margin-top:10px;
+background:#c62828;
+color:white;
+padding:10px;
+border-radius:20px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">📚 BIBLIOTHEQUE JESUSCITY</div>
+<div>
+<a href="index.html">Accueil</a>
+<a href="livres.html"> Livres</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<section class="section">
+
+<h2>📚 Nos Livres</h2>
+
+<input type="text" id="search" class="search" placeholder="🔎 Rechercher..." onkeyup="rechercherLivre()">
+
+<div class="livres">
+
+<div class="livre">
+<img src="couverturelivre.jpg">
+<h3>Titre: Celui que j'aime</h3>
+<p>Auteur : Charles Konse BORO</p>
+<br><br>
+<a href="pagedegarde.pdf" target="_blank">Cliquer pour lire un extrait</a>
+<a href="https://www.thebookedition.com/fr/celui-que-j-aime-p-423907.html">📖 Lire le livre</a>
+</div>
+
+
+</div>
+
+</section>
+
+<script>
+function rechercherLivre(){
+let input=document.getElementById("search").value.toLowerCase();
+let livres=document.getElementsByClassName("livre");
+
+for(let i=0;i<livres.length;i++){
+let texte=livres[i].innerText.toLowerCase();
+livres[i].style.display=texte.includes(input)?"block":"none";
+}
+}
+</script>
+
+</body>
+</html>
